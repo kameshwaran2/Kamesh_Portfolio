@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kameshwaran</title>
+    <style>
+      :root {
+        --lavender: #967bb6;
+        --light-lavender: #e6e6fa;
+        --dark-purple: #4f244f;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        top: 0;
+      }
+      body {
+        line-height: 1.6;
+        color: #333;
+      }
+      header {
+        background: var(--lavender);
+        color: white;
+        padding: 1rem;
+        position: fixed;
+        width: 100%;
+      }
+      nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        max-width: 800px;
+        margin: auto;
+        height: 7vh;
+      }
+      .nav-links {
+        display: flex;
+        list-style: none;
+      }
+      .nav-links li {
+        margin-left: 1.2rem;
+        position: relative;
+      }
+      .nav-links a {
+        color: white;
+        text-decoration: none;
+        font-weight: 500;
+        padding: 0.5rem;
+        transition: all 0.3s ease;
+      }
+      .nav-links a:hover {
+        color: var(--light-lavender);
+      }
+      .nav-links a::after {
+        content: "";
+        position: absolute;
+        width: 0;
+        height: 2px;
+        background: var(--light-lavender);
+        bottom: 0;
+        left: 0;
+        transition: width 0.3s ease;
+      }
+      .nav-links a:hover::after {
+        width: 100%;
+      }
+      section {
+        padding: 3rem 1rem;
+        max-width: 800px;
+        margin: 0 auto;
+      }
+      #home {
+        background: linear-gradient(135deg, var(--light-lavender), white);
+        display: flex;
+        flex-wrap: wrap;
+        margin-top: 60px;
+        min-height: 70vh;
+        align-items: center;
+      }
+      .home-left {
+        flex: 0 0 60%;
+        padding: 2rem;
+      }
+      .home-right {
+        flex: 0 0 40%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .home-text h1 {
+        font-size: 2.2rem;
+        color: var(--dark-purple);
+        margin-bottom: 1rem;
+      }
+      .home-text p {
+        font-size: 1.1rem;
+        margin-bottom: 1.5rem;
+        color: #555;
+      }
+      .profile-img {
+        opacity: 5;
+        height: fit-content;
+        transition: opacity 0.3s ease;
+      }
+      .button {
+        background: var(--lavender);
+        color: white;
+        padding: 0.7rem 1.5rem;
+        border-radius: 30px;
+        text-decoration: none;
+        font-weight: 500;
+        transition: all 0.3s ease;
+        border: 2px solid var(--lavender);
+      }
+      .button:hover {
+        background: transparent;
+        color: var(--lavender);
+        transform: translateY(-3px);
+      }
+      .profile-img {
+        /* opacity: 0.5; */
+        height: 220px;
+        width: 220px;
+        border-radius: 50%;
+        object-fit: cover;
+      }
+
+      .profile-img:hover {
+        opacity: 1;
+      }
+      .card {
+        background: white;
+        padding: 1.5rem;
+        border-radius: 10px;
+        margin: 1rem 0;
+        box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+      }
+      .skills-group h3 {
+        color: var(--lavender);
+        border-bottom: 2px solid var(--lavender);
+        padding-bottom: 0.5rem;
+        margin-bottom: 0.8rem;
+      }
+      footer {
+        background: var(--lavender);
+        color: white;
+        text-align: center;
+        padding: 1.5rem;
+      }
+      @media (max-width: 600px) {
+        #home {
+          flex-direction: column;
+        }
+        .home-left,
+        .home-right {
+          flex: 0 0 100%;
+          text-align: center;
+        }
+        .profile-img {
+          max-width: 180px;
+          margin-top: 1rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="logo">KAMESHWARAN</div>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section id="home">
+      <div class="home-left home-text">
+        <br /><br /><br /><br />
+        <h1>Full Stack Developer</h1>
+        <p>
+          Specialized in HTML, CSS, Bootstrap, JavaScript, React, Java, Spring
+          Boot, and MySQL. Skilled in building responsive web applications with
+          seamless front-end and back-end integration. Passionate about writing
+          clean, efficient code and delivering user-friendly solutions
+        </p>
+        <a href="#contact" class="button">Get In Touch</a>
+      </div>
+      <div class="home-right">
+        <img src="KAMESH_2.png" alt="Profile Photo" class="profile-img" />
+      </div>
+    </section>
+
+    <section id="education">
+      <h1>Education</h1>
+      <div class="card">
+        <h3>B.Tech Information Technology</h3>
+        <p>Dhanalakshmi Srinivasan College, Chennai</p>
+        <p>2021-2025 | CGPA: 8.01</p>
+      </div>
+      <div class="card">
+        <h3>State Board (12th)</h3>
+        <p>Velamal Global Schools, Chennai</p>
+        <p>2021 | 86.8%</p>
+      </div>
+      <div class="card">
+        <h3>State Board (10th)</h3>
+        <p>Velamal Global Schools, Chennai</p>
+        <p>2019 | 82.2%</p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h1>Skills</h1>
+      <div class="skills-group">
+        <h3>Technical Skills</h3>
+        <p>JAVA, MYSQL, HTML, CSS, REACT ,SPRINGBOOT</p>
+      </div>
+      <div class="skills-group">
+        <h3>Area Of Interest</h3>
+        <p>JAVA, SPRINGBOOT</p>
+      </div>
+      <div class="skills-group">
+        <h3>Other Skills</h3>
+        <p>PYTHON, AIML</p>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h1>Projects</h1>
+      <div class="card">
+        <h3>Machine Learning Intern</h3>
+        <p>
+          Created a multi-lingual intelligent web application using Logistic
+          Regression (LR) with RESTful API integration, enabling multi-disease
+          symptom selection and enhancing accessibility across 5,000+ dataset
+          entries, achieving Precision: 91%, Recall: 88%, and F1-score: 89%.
+        </p>
+        <p>
+          Applied LR evaluation metrics, reducing false positives by 12% in
+          real-time behavior analysis, supporting identification of 15+ new
+          upsell opportunities weekly.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Online Assessment Website</h3>
+        <p>
+          Executed a full-stack online assessment platform using React.js with
+          secure user authentication and role-based access control within 10
+          days.
+        </p>
+        <p>
+          Created a MongoDB database for data storage and Redux for state
+          management, ensuring efficient handling of test data and user
+          sessions, reducing load time from 5s to 2s.
+        </p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h1>Contact Me</h1>
+      <div class="card">
+        <p>📧 kameshjk21@gmail.com</p>
+        <p>📞 +91 8610863860</p>
+        <p>
+          🔗
+          <a href="https://www.linkedin.com/in/kamesh07"
+            >linkedin.com/in/kameshwaran-Lin</a
+          >
+        </p>
+        <p>
+          🔗
+          <a
+            href="https://drive.google.com/file/d/16V4IDnFYMkaEGfiEkT0DVC1Sl3EiTSuh/view?usp=drive_link"
+            >MY-RESUME</a
+          >
+        </p>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2025 KAMESHWARAN. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
